@@ -1,0 +1,6 @@
+{
+  "name": "AI Learning and Focus Platform",
+  "description": "An advanced, full-stack learning platform featuring personalized AI-generated roadmaps, Pomodoro focus tracking, interactive AI tutoring, and gamified XP rewards to accelerate subject mastery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
